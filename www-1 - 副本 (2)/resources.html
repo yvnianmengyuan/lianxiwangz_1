@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习资料 - 计算机协会</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resources.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="img/屏幕截图 2025-08-21 211615.png" alt="计算机协会Logo" class="logo-img">
+                <span class="logo-text">计算机协会</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">社团介绍</a>
+                </li>
+                <li class="nav-item">
+                    <a href="achievements.html" class="nav-link">竞赛荣誉</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="resources.html" class="nav-link">学习资料</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>学习资料</h1>
+                <p>系统化的学习资源，助力技术成长</p>
+            </div>
+        </section>
+
+        <section class="resource-categories">
+            <div class="container">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-category="all">全部资源</button>
+                    <button class="tab-btn" data-category="basic">基础入门</button>
+                    <button class="tab-btn" data-category="algorithm">算法竞赛</button>
+                    <button class="tab-btn" data-category="web">Web开发</button>
+                    <button class="tab-btn" data-category="ai">人工智能</button>
+                    <button class="tab-btn" data-category="tools">工具资源</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="learning-paths">
+            <div class="container">
+                <h2>学习路径</h2>
+                <div class="paths-grid">
+                    <div class="path-card">
+                        <div class="path-header">
+                            <div class="path-icon">🚀</div>
+                            <h3>编程入门路径</h3>
+                        </div>
+                        <div class="path-levels">
+                            <div class="level">
+                                <div class="level-badge">1</div>
+                                <div class="level-content">
+                                    <h4>编程基础</h4>
+                                    <p>C/C++、Python语法基础</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">2</div>
+                                <div class="level-content">
+                                    <h4>数据结构</h4>
+                                    <p>数组、链表、树、图等</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">3</div>
+                                <div class="level-content">
+                                    <h4>算法入门</h4>
+                                    <p>排序、搜索、动态规划</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#basic-resources" class="path-link">查看资源 →</a>
+                    </div>
+
+                    <div class="path-card">
+                        <div class="path-header">
+                            <div class="path-icon">🏆</div>
+                            <h3>算法竞赛路径</h3>
+                        </div>
+                        <div class="path-levels">
+                            <div class="level">
+                                <div class="level-badge">1</div>
+                                <div class="level-content">
+                                    <h4>基础算法</h4>
+                                    <p>贪心、分治、搜索算法</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">2</div>
+                                <div class="level-content">
+                                    <h4>进阶算法</h4>
+                                    <p>动态规划、图论、数论</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">3</div>
+                                <div class="level-content">
+                                    <h4>高级算法</h4>
+                                    <p>计算几何、字符串算法</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#algorithm-resources" class="path-link">查看资源 →</a>
+                    </div>
+
+                    <div class="path-card">
+                        <div class="path-header">
+                            <div class="path-icon">🌐</div>
+                            <h3>Web开发路径</h3>
+                        </div>
+                        <div class="path-levels">
+                            <div class="level">
+                                <div class="level-badge">1</div>
+                                <div class="level-content">
+                                    <h4>前端基础</h4>
+                                    <p>HTML、CSS、JavaScript</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">2</div>
+                                <div class="level-content">
+                                    <h4>前端框架</h4>
+                                    <p>React、Vue.js、Angular</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">3</div>
+                                <div class="level-content">
+                                    <h4>全栈开发</h4>
+                                    <p>Node.js、数据库、部署</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#web-resources" class="path-link">查看资源 →</a>
+                    </div>
+
+                    <div class="path-card">
+                        <div class="path-header">
+                            <div class="path-icon">🤖</div>
+                            <h3>人工智能路径</h3>
+                        </div>
+                        <div class="path-levels">
+                            <div class="level">
+                                <div class="level-badge">1</div>
+                                <div class="level-content">
+                                    <h4>数学基础</h4>
+                                    <p>线性代数、概率统计</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">2</div>
+                                <div class="level-content">
+                                    <h4>机器学习</h4>
+                                    <p>监督学习、无监督学习</p>
+                                </div>
+                            </div>
+                            <div class="level">
+                                <div class="level-badge">3</div>
+                                <div class="level-content">
+                                    <h4>深度学习</h4>
+                                    <p>神经网络、CNN、RNN</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#ai-resources" class="path-link">查看资源 →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="resource-sections">
+            <div class="container">
+                <!-- 基础入门资源 -->
+                <div class="resource-section" id="basic-resources">
+                    <h2>基础入门资源</h2>
+                    <div class="resources-grid">
+                        <div class="resource-item">
+                            <div class="resource-type">📘 电子书</div>
+                            <h3>C++ Primer Plus</h3>
+                            <p>C++编程经典入门教材，适合零基础学习</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">初级</span>
+                                <span class="downloads">下载次数：2.3k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载PDF</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">📘 电子书</div>
+                            <h3>Python编程：从入门到实践</h3>
+                            <p>Python语言入门经典，包含项目实战</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">初级</span>
+                                <span class="downloads">下载次数：3.1k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载PDF</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">🎥 视频课程</div>
+                            <h3>C语言基础教程</h3>
+                            <p>32课时完整C语言入门课程</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">初级</span>
+                                <span class="downloads">观看次数：5.2k</span>
+                            </div>
+                            <a href="#" class="download-btn">观看课程</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">📊 PPT课件</div>
+                            <h3>数据结构基础</h3>
+                            <p>数据结构入门课件，图文并茂</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">初级-中级</span>
+                                <span class="downloads">下载次数：1.8k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载课件</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 算法竞赛资源 -->
+                <div class="resource-section" id="algorithm-resources">
+                    <h2>算法竞赛资源</h2>
+                    <div class="resources-grid">
+                        <div class="resource-item">
+                            <div class="resource-type">📘 电子书</div>
+                            <h3>算法竞赛入门经典</h3>
+                            <p>刘汝佳经典教材，算法竞赛必备</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级-高级</span>
+                                <span class="downloads">下载次数：4.5k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载PDF</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">📝 题库</div>
+                            <h3>LeetCode题解合集</h3>
+                            <p>精选300道LeetCode题目详解</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级</span>
+                                <span class="downloads">下载次数：6.7k</span>
+                            </div>
+                            <a href="#" class="download-btn">查看题解</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">💻 代码模板</div>
+                            <h3>ACM算法模板库</h3>
+                            <p>常用算法模板，C++/Java/Python版本</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级-高级</span>
+                                <span class="downloads">下载次数：3.4k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载模板</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">🏆 历年真题</div>
+                            <h3>蓝桥杯历年真题</h3>
+                            <p>2015-2024年蓝桥杯真题及解析</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级</span>
+                                <span class="downloads">下载次数：2.9k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载真题</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web开发资源 -->
+                <div class="resource-section" id="web-resources">
+                    <h2>Web开发资源</h2>
+                    <div class="resources-grid">
+                        <div class="resource-item">
+                            <div class="resource-type">📘 电子书</div>
+                            <h3>JavaScript高级程序设计</h3>
+                            <p>JS开发经典教材，深入理解JS</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级</span>
+                                <span class="downloads">下载次数：4.1k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载PDF</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">🎥 视频课程</div>
+                            <h3>React全家桶教程</h3>
+                            <p>从零开始学习React生态</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级</span>
+                                <span class="downloads">观看次数：8.3k</span>
+                            </div>
+                            <a href="#" class="download-btn">观看课程</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">📁 项目源码</div>
+                            <h3>Node.js项目实战</h3>
+                            <p>完整的Node.js后端项目源码</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级-高级</span>
+                                <span class="downloads">下载次数：2.7k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载源码</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">🛠️ 开发工具</div>
+                            <h3>前端开发工具集</h3>
+                            <p>VSCode插件、构建工具配置等</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">初级-中级</span>
+                                <span class="downloads">下载次数：5.6k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载工具</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI资源 -->
+                <div class="resource-section" id="ai-resources">
+                    <h2>人工智能资源</h2>
+                    <div class="resources-grid">
+                        <div class="resource-item">
+                            <div class="resource-type">📘 电子书</div>
+                            <h3>深度学习</h3>
+                            <p>Ian Goodfellow经典教材</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">高级</span>
+                                <span class="downloads">下载次数：3.8k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载PDF</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">💻 代码示例</div>
+                            <h3>TensorFlow教程</h3>
+                            <p>TensorFlow 2.0入门到精通</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级-高级</span>
+                                <span class="downloads">下载次数：2.5k</span>
+                            </div>
+                            <a href="#" class="download-btn">查看教程</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">📊 数据集</div>
+                            <h3>机器学习数据集</h3>
+                            <p>常用ML数据集整理</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级</span>
+                                <span class="downloads">下载次数：1.9k</span>
+                            </div>
+                            <a href="#" class="download-btn">下载数据集</a>
+                        </div>
+                        <div class="resource-item">
+                            <div class="resource-type">🎥 视频课程</div>
+                            <h3>计算机视觉入门</h3>
+                            <p>OpenCV图像处理基础</p>
+                            <div class="resource-meta">
+                                <span class="difficulty">中级</span>
+                                <span class="downloads">观看次数：4.2k</span>
+                            </div>
+                            <a href="#" class="download-btn">观看课程</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-resources">
+            <div class="container">
+                <h2>工具与环境</h2>
+                <div class="tools-grid">
+                    <div class="tool-category">
+                        <h3>开发环境</h3>
+                        <ul class="tool-list">
+                            <li>
+                                <strong>VSCode</strong>
+                                <span>免费开源的代码编辑器</span>
+                                <a href="#" class="tool-link">下载</a>
+                            </li>
+                            <li>
+                                <strong>CLion</strong>
+                                <span>C/C++集成开发环境</span>
+                                <a href="#" class="tool-link">下载</a>
+                            </li>
+                            <li>
+                                <strong>PyCharm</strong>
+                                <span>Python集成开发环境</span>
+                                <a href="#" class="tool-link">下载</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tool-category">
+                        <h3>版本控制</h3>
+                        <ul class="tool-list">
+                            <li>
+                                <strong>Git</strong>
+                                <span>分布式版本控制系统</span>
+                                <a href="#" class="tool-link">下载</a>
+                            </li>
+                            <li>
+                                <strong>GitHub Desktop</strong>
+                                <span>GitHub官方桌面客户端</span>
+                                <a href="#" class="tool-link">下载</a>
+                            </li>
+                            <li>
+                                <strong>Gitee</strong>
+                                <span>国内代码托管平台</span>
+                                <a href="#" class="tool-link">访问</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tool-category">
+                        <h3>在线平台</h3>
+                        <ul class="tool-list">
+                            <li>
+                                <strong>LeetCode</strong>
+                                <span>算法刷题平台</span>
+                                <a href="#" class="tool-link">访问</a>
+                            </li>
+                            <li>
+                                <strong>洛谷</strong>
+                                <span>中文算法竞赛平台</span>
+                                <a href="#" class="tool-link">访问</a>
+                            </li>
+                            <li>
+                                <strong>Codeforces</strong>
+                                <span>国际算法竞赛平台</span>
+                                <a href="#" class="tool-link">访问</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="study-groups">
+            <div class="container">
+                <h2>学习小组</h2>
+                <p>加入我们的学习小组，与志同道合的同学一起学习</p>
+                <div class="groups-grid">
+                    <div class="group-card">
+                        <div class="group-icon">💻</div>
+                        <h3>算法竞赛组</h3>
+                        <p>每周两次集训，备战各类算法竞赛</p>
+                        <div class="group-info">
+                            <span class="member-count">成员：45人</span>
+                            <span class="meeting-time">时间：周三、周六晚</span>
+                        </div>
+                        <a href="#" class="join-btn">申请加入</a>
+                    </div>
+                    <div class="group-card">
+                        <div class="group-icon">🌐</div>
+                        <h3>Web开发组</h3>
+                        <p>项目实战，前后端技术全覆盖</p>
+                        <div class="group-info">
+                            <span class="member-count">成员：38人</span>
+                            <span class="meeting-time">时间：周二、周五晚</span>
+                        </div>
+                        <a href="#" class="join-btn">申请加入</a>
+                    </div>
+                    <div class="group-card">
+                        <div class="group-icon">🤖</div>
+                        <h3>AI学习组</h3>
+                        <p>机器学习、深度学习技术分享</p>
+                        <div class="group-info">
+                            <span class="member-count">成员：25人</span>
+                            <span class="meeting-time">时间：周四晚</span>
+                        </div>
+                        <a href="#" class="join-btn">申请加入</a>
+                    </div>
+                    <div class="group-card">
+                        <div class="group-icon">📱</div>
+                        <h3>移动开发组</h3>
+                        <p>Android、iOS应用开发</p>
+                        <div class="group-info">
+                            <span class="member-count">成员：20人</span>
+                            <span class="meeting-time">时间：周日下午</span>
+                        </div>
+                        <a href="#" class="join-btn">申请加入</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <h2>常见问题</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>零基础可以加入协会吗？</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>当然可以！我们有专门为零基础同学设计的学习路径和入门课程，只要对计算机技术感兴趣，都可以加入我们。</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>如何获取学习资料？</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>注册成为会员后，可以通过协会内部网盘、QQ群文件、GitHub仓库等方式获取所有学习资料。</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>学习小组如何加入？</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>每个学习小组都有专门的QQ群，联系组长申请加入即可。也可以通过参加我们的招新活动了解各小组情况。</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>资料会定期更新吗？</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>是的，我们会根据技术发展和会员需求，定期更新和补充学习资料，确保内容的时效性和实用性。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>计算机协会</h4>
+                    <p>培养计算机人才，推动技术创新</p>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <p>邮箱：csclub@university.edu</p>
+                    <p>地点：计算机学院大楼 301室</p>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#">微信公众号</a>
+                        <a href="#">QQ群</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 计算机协会. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/resources.js"></script>
+</body>
+</html>
